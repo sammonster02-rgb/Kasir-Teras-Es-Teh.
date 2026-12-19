@@ -1,0 +1,42 @@
+
+name: Extract Source Code
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract ZIP
+        run: |
+          mkdir -p /tmp/esteh-source
+          unzip -q esteh_teras_kasir_project.zip -d /tmp/esteh-source
+
+          PROJECT_FILE=$(find /tmp/esteh-source -name pubspec.yaml -print -quit)
+
+          if [ -z "$PROJECT_FILE" ]; then
+            echo "pubspec.yaml tidak ditemukan"
+            exit 1
+          fi
+
+          PROJECT_DIR=$(dirname "$PROJECT_FILE")
+
+          rsync -a --exclude='.git' \
+            --exclude='*.zip' \
+            "$PROJECT_DIR"/ ./
+
+      - name: Save extracted source
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Extract Es Teh Teras source code"
+          git push
