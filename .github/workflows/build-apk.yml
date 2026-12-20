@@ -31,8 +31,8 @@ jobs:
           F=android/app/build.gradle.kts
           sed -i "s/$OLD/$NEW/g" $F
           sed -i "s/minSdk = flutter.minSdkVersion/minSdk = 24/" $F
-          sed -i "s/compileSdk = flutter.compileSdkVersion/compileSdk = 36/" $F
-          sed -i "s/targetSdk = flutter.targetSdkVersion/targetSdk = 36/" $F
+          sed -i -E "s/compileSdk([[:space:]]*=[[:space:]]*)[^[:space:]]+/compileSdk\\1 36/" $F
+          sed -i -E "s/targetSdk([[:space:]]*=[[:space:]]*)[^[:space:]]+/targetSdk\\1 36/" $F
           sed -i 's/android:label="[^"]*"/android:label="Es Teh Teras Kasir"/' android/app/src/main/AndroidManifest.xml
           SRC=android/app/src/main/kotlin
           mkdir -p $SRC/id/esteh/teras/kasir
