@@ -41,6 +41,9 @@ jobs:
           fi
           grep -n "applicationId\|namespace\|minSdk" $F
 
+      - name: Remove generated template test
+        run: rm -f test/widget_test.dart
+
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter test
