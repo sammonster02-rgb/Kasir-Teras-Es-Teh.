@@ -1,0 +1,6 @@
+# Build artifacts
+build/
+.dart_tool/
+.flutter-plugins*
+*.iml
+android/local.properties

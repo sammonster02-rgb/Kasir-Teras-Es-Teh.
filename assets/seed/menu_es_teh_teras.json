@@ -1,0 +1,68 @@
+[
+  {
+    "category": "Es Teh",
+    "name": "Es Teh Original",
+    "variants": [
+      {
+        "name": "Regular",
+        "price": 5000
+      },
+      {
+        "name": "Large",
+        "price": 7000
+      }
+    ]
+  },
+  {
+    "category": "Es Teh",
+    "name": "Es Teh Lemon",
+    "variants": [
+      {
+        "name": "Regular",
+        "price": 7000
+      },
+      {
+        "name": "Large",
+        "price": 9000
+      }
+    ]
+  },
+  {
+    "category": "Teh Susu",
+    "name": "Es Teh Susu",
+    "variants": [
+      {
+        "name": "Regular",
+        "price": 8000
+      },
+      {
+        "name": "Large",
+        "price": 10000
+      }
+    ]
+  },
+  {
+    "category": "Teh Buah",
+    "name": "Es Teh Leci",
+    "variants": [
+      {
+        "name": "Regular",
+        "price": 9000
+      },
+      {
+        "name": "Large",
+        "price": 11000
+      }
+    ]
+  },
+  {
+    "category": "Teh Panas",
+    "name": "Teh Panas",
+    "variants": [
+      {
+        "name": "Regular",
+        "price": 4000
+      }
+    ]
+  }
+]

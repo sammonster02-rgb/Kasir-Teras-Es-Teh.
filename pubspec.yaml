@@ -1,0 +1,29 @@
+name: esteh_teras_kasir
+description: Aplikasi kasir offline Es Teh Teras
+publish_to: "none"
+version: 1.0.0+1
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  shared_preferences: ^2.3.5
+  crypto: ^3.0.6
+  intl: ^0.20.2
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  share_plus: ^10.1.4
+  file_picker: ^8.1.7
+  csv: ^6.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/seed/menu_es_teh_teras.json
